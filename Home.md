@@ -22,7 +22,7 @@ Welcome to the Intuit OAuth Node.js Client FAQ! This guide answers common questi
 
 ### What is this library?
 
-The `intuit-oauth` library is a Node.js client that simplifies OAuth 2.0 and OpenID Connect authentication with Intuit services (QuickBooks Online, QuickBooks Payments). It handles token management, API calls, error handling, and automatic retries.
+The `intuit-oauth` library is a Node.js client that simplifies OAuth 2.0 and OpenID Connect authentication with Intuit services (QuickBooks Online). It handles token management, API calls, error handling, and automatic retries.
 
 ### What version of Node.js do I need?
 
